@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* APP BACKGROUND */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    #d32f2f 0%,
+    #d32f2f 40%,
+    #ffffff 40%,
+    #ffffff 100%
+  );
+}
+
+/* HEADER */
+.app-header {
+  padding: 24px;
+  text-align: center;
+  color: white;
+  border-bottom: 6px solid black;
+}
+
+.app-header h1 {
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* CONTENT AREA */
+.content {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+/* CARD STYLE FOR EACH COMPONENT */
+.content > div {
+  background: white;
+  border: 3px solid #d32f2f;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 0 black;
+}
+
+/* TITLES */
+h2 {
+  color: #d32f2f;
+  margin-bottom: 10px;
+}
+
+/* BUTTONS (POKÉMON STYLE) */
+button {
+  background: #d32f2f;
+  color: white;
+  border: 3px solid black;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 black;
+  transition: all 0.15s ease;
+}
+
+button:hover {
+  background: #b71c1c;
+}
+
+button:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 black;
+}
+
+/* SELECT (DROPDOWN) */
+select {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 2px solid black;
+  background: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* IMAGE (POKÉMON SPRITE) */
+img {
+  margin-top: 10px;
+  width: 120px;
+  image-rendering: pixelated;
+}
